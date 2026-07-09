@@ -1,0 +1,22 @@
+{
+  "name": "vite-plugin-react-aot-i18n",
+  "version": "0.0.0",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublish": "npm run build"
+  },
+  "peerDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@rollup/plugin-babel": "^6.0.4"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.2",
+    "vite": "^5.2.0"
+  }
+}
